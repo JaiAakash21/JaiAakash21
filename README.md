@@ -84,12 +84,12 @@ Applied ML · Offline-first systems · System design
 <!-- profile-stats:start -->
 <p align="center">
   <a href="https://leetcode.com/u/jaiaakash21/"><img src="assets/leetcode-stats.png" width="380" alt="LeetCode jaiaakash21: 156 problems solved — 61 Easy, 67 Medium, 28 Hard. Verified 2026-12-28."></a>
-  <a href="https://github.com/JaiAakash21"><img src="assets/github-stats.png" width="380" alt="GitHub JaiAakash21: 426 contributions in the last year, 38 public repositories, 7 stars on public repositories, 10 public pull requests authored. Verified 2026-12-28."></a>
+  <a href="https://github.com/JaiAakash21"><img src="assets/github-stats.png" width="380" alt="GitHub JaiAakash21: 428 contributions in the last year, 38 public repositories, 7 stars on public repositories, 10 public pull requests authored. Verified 2026-12-28."></a>
 </p>
 
 **LeetCode:** 156 solved · 61 Easy · 67 Medium · 28 Hard.
 
-**GitHub:** 426 contributions in the last year · 38 public repositories · 7 stars received on public repositories · 10 public pull requests authored.
+**GitHub:** 428 contributions in the last year · 38 public repositories · 7 stars received on public repositories · 10 public pull requests authored.
 
 <sub>Public profile figures. Last verified: LeetCode 2026-12-28 · GitHub 2026-12-28. Click either card to open the source profile.</sub>
 <!-- profile-stats:end -->
