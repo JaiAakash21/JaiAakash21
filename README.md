@@ -63,19 +63,36 @@ Reproducible day-ahead hourly forecasts and crew preparation windows. Recorded h
 ## Technical toolkit
 
 **Backend**  
-`Java` `Spring Boot` `Python` `FastAPI` `REST APIs`
+<img src="assets/toolkit/java.png" alt="Java" width="84" height="34"> <img src="assets/toolkit/spring-boot.png" alt="Spring Boot" width="132" height="34"> <img src="assets/toolkit/python.png" alt="Python" width="101" height="34"> <img src="assets/toolkit/fastapi.png" alt="FastAPI" width="105" height="34"> <img src="assets/toolkit/rest-api.png" alt="REST APIs" width="123" height="34">
 
 **Data & infrastructure**  
-`PostgreSQL` `MySQL` `Kafka` `Docker`
+<img src="assets/toolkit/postgresql.png" alt="PostgreSQL" width="133" height="34"> <img src="assets/toolkit/mysql.png" alt="MySQL" width="102" height="34"> <img src="assets/toolkit/kafka.png" alt="Kafka" width="92" height="34"> <img src="assets/toolkit/docker.png" alt="Docker" width="101" height="34">
 
 **Frontend**  
-`TypeScript` `JavaScript` `React` `Next.js`
+<img src="assets/toolkit/typescript.png" alt="TypeScript" width="127" height="34"> <img src="assets/toolkit/javascript.png" alt="JavaScript" width="125" height="34"> <img src="assets/toolkit/react.png" alt="React" width="91" height="34"> <img src="assets/toolkit/nextjs.png" alt="Next.js" width="100" height="34">
 
 **Engineering practices**  
-Integration testing · API contracts · Relational modeling · Git · GitHub Actions
+Integration testing · API contracts · Relational modeling
+
+<img src="assets/toolkit/git.png" alt="Git" width="71" height="34"> <img src="assets/toolkit/github-actions.png" alt="GitHub Actions" width="155" height="34">
 
 **Exploring**  
 Applied ML · Offline-first systems · System design
+
+## Coding & GitHub activity
+
+<!-- profile-stats:start -->
+<p align="center">
+  <a href="https://leetcode.com/u/jaiaakash21/"><img src="assets/leetcode-stats.png" width="380" alt="LeetCode jaiaakash21: 156 problems solved — 61 Easy, 67 Medium, 28 Hard. Verified 2026-12-28."></a>
+  <a href="https://github.com/JaiAakash21"><img src="assets/github-stats.png" width="380" alt="GitHub JaiAakash21: 426 contributions in the last year, 38 public repositories, 7 stars on public repositories, 10 public pull requests authored. Verified 2026-12-28."></a>
+</p>
+
+**LeetCode:** 156 solved · 61 Easy · 67 Medium · 28 Hard.
+
+**GitHub:** 426 contributions in the last year · 38 public repositories · 7 stars received on public repositories · 10 public pull requests authored.
+
+<sub>Public profile figures. Last verified: LeetCode 2026-12-28 · GitHub 2026-12-28. Click either card to open the source profile.</sub>
+<!-- profile-stats:end -->
 
 ## Currently
 

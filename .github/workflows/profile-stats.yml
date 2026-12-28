@@ -1,0 +1,48 @@
+name: Refresh public profile stats
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/refresh_profile_stats.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'JaiAakash21/JaiAakash21'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install chart renderer
+        run: python -m pip install Pillow==13.0.0
+      - name: Refresh public source figures and cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/refresh_profile_stats.py
+      - name: Commit only generated statistics
+        run: |
+          git add README.md assets/profile-stats.json assets/github-stats.png assets/leetcode-stats.png
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh verified public profile statistics"
+          git push origin HEAD:main
