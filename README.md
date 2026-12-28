@@ -91,7 +91,7 @@ Applied ML · Offline-first systems · System design
 
 **GitHub:** 428 contributions in the last year · 38 public repositories · 7 stars received on public repositories · 10 public pull requests authored.
 
-<sub>Public profile figures. Last verified: LeetCode 2026-12-28 · GitHub 2026-12-28. Click either card to open the source profile.</sub>
+<sub>Public profile figures · refreshed daily by GitHub Actions. Last verified: LeetCode 2026-12-28 · GitHub 2026-12-28. Click either card to open the source profile.</sub>
 <!-- profile-stats:end -->
 
 ## Currently

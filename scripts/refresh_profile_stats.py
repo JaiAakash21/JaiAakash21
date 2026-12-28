@@ -238,7 +238,7 @@ def render(data):
 
 **GitHub:** {gg["contributions_last_year"]:,} contributions in the last year · {gg["public_repositories"]} public repositories · {gg["public_repo_stars"]} stars received on public repositories · {gg["public_prs_authored"]} public pull requests authored.
 
-<sub>Public profile figures. Last verified: LeetCode {lg["verified_on"]} · GitHub {gg["verified_on"]}. Click either card to open the source profile.</sub>
+<sub>Public profile figures · refreshed daily by GitHub Actions. Last verified: LeetCode {lg["verified_on"]} · GitHub {gg["verified_on"]}. Click either card to open the source profile.</sub>
 {END}"""
     readme = README.read_text(encoding="utf-8")
     if readme.count(START) != 1 or readme.count(END) != 1:
