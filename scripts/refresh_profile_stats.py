@@ -55,20 +55,33 @@ def request(url, *, data=None, github_api=False):
 class ContributionHeading(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.inside = False
+        self.tag = None
         self.parts = []
+        self.headings = []
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("h1", "h2", "h3") and dict(attrs).get("id") == "js-contribution-activity-description":
-            self.inside = True
+        if tag in ("h1", "h2", "h3"):
+            self.tag = tag
+            self.parts = []
 
     def handle_endtag(self, tag):
-        if self.inside and tag in ("h1", "h2", "h3"):
-            self.inside = False
+        if tag == self.tag:
+            self.headings.append(" ".join(self.parts))
+            self.tag = None
 
     def handle_data(self, data):
-        if self.inside:
+        if self.tag is not None:
             self.parts.append(data)
+
+
+def contribution_count(html):
+    parser = ContributionHeading()
+    parser.feed(html)
+    for heading in parser.headings:
+        match = re.search(r"([0-9][0-9,]*)\s+contributions?\s+in the last year", heading)
+        if match:
+            return int(match.group(1).replace(",", ""))
+    return None
 
 
 def integer(value):
@@ -113,12 +126,13 @@ def github_data(today):
     prs = request(f"{api}/search/issues?{q}", github_api=True)
     if prs.get("incomplete_results") is not False:
         raise ValueError("GitHub public PR results incomplete")
-    heading = ContributionHeading()
-    heading.feed(request(f"https://github.com/{GH}"))
-    match = re.search(r"([0-9][0-9,]*)\s+contributions?\s+in the last year", " ".join(heading.parts))
-    if not match:
+    contributions = contribution_count(request(f"https://github.com/{GH}"))
+    if contributions is None:
+        # GitHub may render the public calendar in a separate fragment.
+        contributions = contribution_count(request(f"https://github.com/users/{GH}/contributions"))
+    if contributions is None:
         raise ValueError("Public contribution calendar count unavailable")
-    return {"username": GH, "contributions_last_year": int(match.group(1).replace(",", "")),
+    return {"username": GH, "contributions_last_year": contributions,
             "public_repositories": expected, "public_repo_stars": stars,
             "public_prs_authored": integer(prs["total_count"]), "verified_on": today}
 
@@ -253,7 +267,16 @@ def main():
                 print(f"{source}: public stats refreshed")
             except Exception as exc:
                 # Authentication, rate limits, and partial data leave the last known snapshot intact.
-                print(f"::warning::{source}: refresh unavailable ({type(exc).__name__}); keeping verified snapshot")
+                # Only emit fixed diagnostic messages; never expose raw response bodies or credentials.
+                safe_reasons = {
+                    "GitHub profile mismatch", "Invalid repository list",
+                    "Public repository counts do not agree", "GitHub public PR results incomplete",
+                    "Public contribution calendar count unavailable", "LeetCode returned a GraphQL error",
+                    "LeetCode username mismatch", "LeetCode solved count does not match difficulty breakdown",
+                    "Expected non-negative integer", "Source response exceeds size limit",
+                }
+                reason = str(exc) if str(exc) in safe_reasons else type(exc).__name__
+                print(f"::warning::{source}: refresh unavailable ({reason}); keeping verified snapshot")
         if succeeded == 0:
             raise RuntimeError("Neither source could be refreshed; existing cards unchanged")
         SNAPSHOT.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
