@@ -10,12 +10,14 @@ I focus on backend engineering and reliable software: API design, relational dat
 
 | Project | Engineering focus | Tech |
 |---|---|---|
-| [**CrashBearing**](https://github.com/JaiAakash21/CrashBearing) | Deterministic incident-location resolver, evidence-based candidate ranking, frozen API contracts and synthetic evaluation. [Demo](https://crashbearing.vercel.app) | FastAPI, Next.js, Python |
-| [**FraudLens**](https://github.com/JaiAakash21/acentra-Goodfellas) | Rule-based transaction risk scoring, reviewer queue and audit trail. [Synthetic demo](https://fraudlens-psi.vercel.app/) | FastAPI, React, TypeScript, Python |
-| [**Civic Balance · HackOdisha**](https://github.com/JaiAakash21/civic-balance-hackodisha) | Budget-constrained municipal project allocation and explainable exclusions. [Demo](https://civic-balance-hackodisha.vercel.app/) | Python, FastAPI, Next.js |
-| [**Bike Share Shift Planner**](https://github.com/JaiAakash21/rap-bike-share-demand-planner) | Reproducible day-ahead hourly forecasts and crew preparation windows. Recorded holdout MAE: 53.62 rentals vs. 62.87 for the weekly baseline. [Hosted planner](https://rap-bike-share-shift-planner.streamlit.app/) | Python, scikit-learn, Streamlit |
-| [**CampusFix**](https://github.com/JaiAakash21/Campusfix) | Campus maintenance tracking with REST endpoints, role-based access, SQL persistence and CSRF-protected sessions. [Demo](https://campusfix.free.nf/) | React, PHP, MySQL |
 | [**Offline-First App**](https://github.com/JaiAakash21/Offline-First-App) | Encrypted IndexedDB storage, service-worker caching, queued actions and conflict resolution against a simulated in-memory remote store. [Demo](https://offline-first-app-seven.vercel.app/) | JavaScript, IndexedDB, Web Crypto |
+| [**FraudLens**](https://github.com/JaiAakash21/acentra-Goodfellas) | Rule-based transaction risk scoring, reviewer queue and audit trail. [Synthetic demo](https://fraudlens-psi.vercel.app/) | FastAPI, React, TypeScript, Python |
+| [**CampusFix**](https://github.com/JaiAakash21/Campusfix) | Campus maintenance tracking with REST endpoints, role-based access, SQL persistence and CSRF-protected sessions. [Demo](https://campusfix.free.nf/) | React, PHP, MySQL |
+| [**CrimeLens AI**](https://github.com/JaiAakash21/crimelens-ai) | FastAPI incident-reporting prototype, Gemini classification, DBSCAN hotspot analysis and risk scoring; mocked backend tests and frontend typechecks. | FastAPI, Supabase, Next.js, Expo |
+| [**CrashBearing**](https://github.com/JaiAakash21/CrashBearing) | Deterministic incident-location resolver, evidence-based candidate ranking, frozen API contracts and synthetic evaluation. [Demo](https://crashbearing.vercel.app) | FastAPI, Next.js, Python |
+| [**Bike Share Shift Planner**](https://github.com/JaiAakash21/rap-bike-share-demand-planner) | Reproducible day-ahead hourly forecasts and crew preparation windows. Recorded holdout MAE: 53.62 rentals vs. 62.87 for the weekly baseline. [Hosted planner](https://rap-bike-share-shift-planner.streamlit.app/) | Python, scikit-learn, Streamlit |
+
+Additional project: [Civic Balance · HackOdisha](https://github.com/JaiAakash21/civic-balance-hackodisha) — budget-constrained municipal project allocation.
 
 ## Technical toolkit
 
