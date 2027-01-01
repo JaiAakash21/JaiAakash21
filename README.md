@@ -83,15 +83,15 @@ Applied ML · Offline-first systems · System design
 
 <!-- profile-stats:start -->
 <p align="center">
-  <a href="https://leetcode.com/u/jaiaakash21/"><img src="assets/leetcode-stats.png" width="380" alt="LeetCode jaiaakash21: 156 problems solved — 61 Easy, 67 Medium, 28 Hard. Verified 2026-12-31."></a>
-  <a href="https://github.com/JaiAakash21"><img src="assets/github-stats.png" width="380" alt="GitHub JaiAakash21: 467 contributions in the last year, 41 public repositories, 7 stars on public repositories, 15 public pull requests authored. Verified 2026-12-31."></a>
+  <a href="https://leetcode.com/u/jaiaakash21/"><img src="assets/leetcode-stats.png" width="380" alt="LeetCode jaiaakash21: 156 problems solved — 61 Easy, 67 Medium, 28 Hard. Verified 2027-01-01."></a>
+  <a href="https://github.com/JaiAakash21"><img src="assets/github-stats.png" width="380" alt="GitHub JaiAakash21: 481 contributions in the last year, 41 public repositories, 7 stars on public repositories, 17 public pull requests authored. Verified 2027-01-01."></a>
 </p>
 
 **LeetCode:** 156 solved · 61 Easy · 67 Medium · 28 Hard.
 
-**GitHub:** 467 contributions in the last year · 41 public repositories · 7 stars received on public repositories · 15 public pull requests authored.
+**GitHub:** 481 contributions in the last year · 41 public repositories · 7 stars received on public repositories · 17 public pull requests authored.
 
-<sub>Public profile figures · refreshed daily by GitHub Actions. Last verified: LeetCode 2026-12-31 · GitHub 2026-12-31. Click either card to open the source profile.</sub>
+<sub>Public profile figures · refreshed daily by GitHub Actions. Last verified: LeetCode 2027-01-01 · GitHub 2027-01-01. Click either card to open the source profile.</sub>
 <!-- profile-stats:end -->
 
 ## Currently
